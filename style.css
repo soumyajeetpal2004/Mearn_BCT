@@ -1,0 +1,151 @@
+/* General page look */
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f7f7fb;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3{
+    text-align: center;
+    color: #4a4a8a;
+}
+
+/* Paragraph */
+p{
+    line-height: 1.5;
+}
+
+/* Sections spacing */
+section{
+    margin: 20px 0;
+    padding: 10px;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+/* Navigation */
+nav{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    margin: 0 10px;
+    color: #4a4a8a;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #ff6b81;
+}
+
+/* Lists */
+ul, ol{
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Images */
+img{
+    width: 150px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Links */
+a{
+    color: #ff6b81;
+}
+
+/* Form styling */
+form{
+    background: white;
+    width: 380px;
+    margin: 25px auto;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Labels */
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* Inputs */
+input, select, textarea{
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* radio & checkbox inline */
+.gender, .skills{
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Button */
+button{
+    width: 100%;
+    margin-top: 15px;
+    padding: 9px;
+    border: none;
+    border-radius: 6px;
+    background: #4a4a8a;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #ff6b81;
+}
+
+/* Footer */
+footer{
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+}
+/* Block elements */
+.block{
+    background-color: #6c8cff;
+    color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* Inline elements */
+.inline{
+    background-color: #ff7a7a;
+    color: white;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 6px;
+}
+.flexbox{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    gap: 10px;
+    background-color: black;
+    padding: 20px;
+
+}
+.item{
+    background-color: #333;
+    padding:20px;
+    margin:10px;
+}
